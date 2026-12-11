@@ -21,7 +21,7 @@ const slugify = (str: string) =>
 export default defineConfig({
   base,
   lang: 'ja-JP',
-  title: '社会性サバイバル',
+  title: 'しゃかさばガイド',
   description: 'マイクラ統合版サーバー『社会性サバイバル』(しゃかさば)の参加方法・規約・追加要素のまとめ',
   cleanUrls: true,
   markdown: { anchor: { slugify } },
