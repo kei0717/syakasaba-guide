@@ -13,6 +13,7 @@ const fmt = (d: string) => {
 
 <template>
   <div class="ss-log">
+    <p v-if="!data.length">まだ変更はありません。</p>
     <div v-for="e in data" :key="e.date" class="ss-log-entry">
       <time class="ss-log-date">{{ fmt(e.date) }}</time>
       <ul>
