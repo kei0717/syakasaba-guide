@@ -469,17 +469,6 @@
 <Recipe tag="crafting_recipe_mohikan" />
 </div>
 
-<div class="ss-item">
-
-### ![](/game/textures/items/item_drill_pack.png){.hicon} ドリルパック {#drill-pack}
-
-背中に着けるドリル。スキル「真の効率厨へ」を持っていると、ブロックを壊したときに、同じ種類のまわりのブロックもまとめて掘ってくれる。スニーク中は動かない。
-
-- 着けている間はネザーゲートを通れません。
-
-<Recipe tag="crafting_recipe_drill_pack" />
-</div>
-
 <p class="ss-group-label">料理</p>
 
 <div class="ss-item">

@@ -711,41 +711,6 @@
       ]
     },
     {
-      "tag": "crafting_recipe_drill_pack",
-      "name": "ドリルパック",
-      "icon": "/game/textures/items/item_drill_pack.png",
-      "items": [
-        {
-          "id": "kei:item_drill_pack",
-          "name": "ドリルパック",
-          "count": 1,
-          "icon": "/game/textures/items/item_drill_pack.png",
-          "materials": [
-            {
-              "id": "minecraft:gold_block",
-              "name": "金ブロック",
-              "count": 32
-            },
-            {
-              "id": "minecraft:iron_block",
-              "name": "鉄ブロック",
-              "count": 16
-            },
-            {
-              "id": "minecraft:diamond",
-              "name": "ダイヤモンド",
-              "count": 16
-            },
-            {
-              "id": "minecraft:piston",
-              "name": "ピストン",
-              "count": 16
-            }
-          ]
-        }
-      ]
-    },
-    {
       "tag": "crafting_recipe_omen",
       "name": "お面",
       "icon": "/game/textures/items/omen/item_omen_creeper.png",

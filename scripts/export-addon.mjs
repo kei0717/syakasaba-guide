@@ -93,14 +93,26 @@ function sliceBracket(src, start) {
 }
 
 // ---------- スキルツリー ----------
+// secret のスキル(星の果て「どうやってここまで?」)とその先のスキルは、ネタバレになるのでサイトに出さない。
+// そのスキルでしか手に入らないレシピ本のレシピも、下のレシピから除く(2026-12-11)
+const hiddenGives = new Set();
 {
   const mod = await importModule(path.join(BP, "scripts/skillTree/skillTreeData.js"));
   const categories = mod.skillCategories
     .filter((c) => !EXCLUDE_SKILL_CATEGORIES.includes(c.id))
     .map((c) => ({ id: c.id, name: c.name, icon: texture(c.icon), requiresSkill: c.requiresSkill ?? null }));
   const catIds = new Set(categories.map((c) => c.id));
+  const parentOf = new Map(mod.skillDefinitions.map((s) => [s.id, s.parent ?? null]));
+  const secretIds = new Set(mod.skillDefinitions.filter((s) => s.secret).map((s) => s.id));
+  const isHidden = (id) => { for (let x = id; x; x = parentOf.get(x)) if (secretIds.has(x)) return true; return false; };
+  const shownGives = new Set();
+  for (const s of mod.skillDefinitions) {
+    const gives = (s.levels ?? []).flatMap((lv) => (lv.commands ?? []).map((c) => /^give\s+@s\s+(\S+)/.exec(c)?.[1]).filter(Boolean));
+    for (const g of gives) (isHidden(s.id) ? hiddenGives : shownGives).add(g);
+  }
+  for (const g of shownGives) hiddenGives.delete(g);
   const skills = mod.skillDefinitions
-    .filter((s) => catIds.has(s.category))
+    .filter((s) => catIds.has(s.category) && !isHidden(s.id))
     .map((s) => ({
       id: s.id,
       category: s.category,
@@ -159,7 +171,7 @@ function sliceBracket(src, start) {
     materials: (r.materialItem ?? []).map((m) => ({ id: m.id, name: m.name, count: m.count })),
   });
   const conv = (list) =>
-    list.map((r) => ({
+    list.filter((r) => !hiddenGives.has("kei:item_" + r.tag)).map((r) => ({
       tag: r.tag,
       name: cleanName(r.name),
       icon: texture(r.texture),
