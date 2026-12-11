@@ -31,7 +31,7 @@
 
 <div class="ss-item">
 
-### ![](/game/textures/items/item_kingyo_0.png){.hicon} 金魚の被り物 {#kingyo}
+### ![](/game/textures/items/item_kingyo_5.png){.hicon} 金魚の被り物 {#kingyo}
 
 金インゴットで鮭を倒すとレアドロップします。プレイヤーの動きに合わせて動きます。
 

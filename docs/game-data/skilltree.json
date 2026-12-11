@@ -62,17 +62,17 @@
       "parent": "gear_paths",
       "levels": [
         {
-          "description": "既存の空を飛ぶ機能やダッシュボードの機能を放棄する代わりに、\nドリフトなどの本格的な車の挙動を導入する。\n※負荷などにより正常な操作ができない可能性があります。",
+          "description": "既存の空を飛ぶ機能やダッシュボードの機能を放棄する代わりに、\nドリフトなどの本格的な車の挙動を導入する。\nハンドルを切りながらジャンプを押し続けるとドリフトし、離すとためた分だけ加速する。\n※負荷などにより正常な操作ができない可能性があります。",
           "materials": [
             {
               "id": "minecraft:iron_ingot",
               "name": "鉄インゴット",
-              "count": 2
+              "count": 32
             },
             {
               "id": "minecraft:rabbit_foot",
               "name": "ウサギの足",
-              "count": 1
+              "count": 16
             }
           ],
           "reward": [
@@ -95,12 +95,12 @@
             {
               "id": "minecraft:iron_ingot",
               "name": "鉄インゴット",
-              "count": 2
+              "count": 32
             },
             {
-              "id": "minecraft:rabbit_foot",
-              "name": "ウサギの足",
-              "count": 1
+              "id": "minecraft:gold_block",
+              "name": "金ブロック",
+              "count": 32
             }
           ],
           "reward": [
@@ -123,9 +123,14 @@
           "description": "ロボットの色が金色になる。",
           "materials": [
             {
-              "id": "minecraft:gold_ingot",
-              "name": "金インゴット",
-              "count": 4
+              "id": "minecraft:gold_block",
+              "name": "金ブロック",
+              "count": 256
+            },
+            {
+              "id": "kei:item_robot",
+              "name": "ロボット",
+              "count": 1
             }
           ],
           "reward": [
@@ -148,12 +153,12 @@
             {
               "id": "minecraft:firework_rocket",
               "name": "花火ロケット",
-              "count": 3
+              "count": 16
             },
             {
               "id": "minecraft:blaze_powder",
               "name": "ブレイズパウダー",
-              "count": 1
+              "count": 16
             }
           ],
           "reward": [
@@ -174,19 +179,44 @@
           "description": "背中のドリルパックで、壊したブロックと同じ種類でつながっているものを 3x3x3 までまとめて掘る。道具は何でもよい(素手でも)が、掘った数だけ耐久が減る。鉱石は幸運が効いて経験値も出る。スニーク中は出ない。ドリルパックのレシピ本を獲得。",
           "materials": [
             {
-              "id": "minecraft:book",
-              "name": "本",
-              "count": 1
+              "id": "minecraft:iron_ingot",
+              "name": "鉄インゴット",
+              "count": 16
+            },
+            {
+              "id": "minecraft:gold_ingot",
+              "name": "金インゴット",
+              "count": 16
             },
             {
               "id": "minecraft:diamond",
               "name": "ダイヤモンド",
-              "count": 1
+              "count": 16
             },
             {
-              "id": "minecraft:iron_pickaxe",
-              "name": "鉄のツルハシ",
-              "count": 1
+              "id": "minecraft:lapis_lazuli",
+              "name": "ラピスラズリ",
+              "count": 16
+            },
+            {
+              "id": "minecraft:redstone",
+              "name": "レッドストーンダスト",
+              "count": 16
+            },
+            {
+              "id": "minecraft:coal",
+              "name": "石炭",
+              "count": 16
+            },
+            {
+              "id": "minecraft:copper_ingot",
+              "name": "銅インゴット",
+              "count": 16
+            },
+            {
+              "id": "minecraft:emerald",
+              "name": "エメラルド",
+              "count": 16
             }
           ],
           "reward": [
@@ -201,14 +231,44 @@
           "description": "ドリルの動きが速くなり、待ち時間が 2 秒から 1.2 秒に縮まる。",
           "materials": [
             {
+              "id": "minecraft:iron_ingot",
+              "name": "鉄インゴット",
+              "count": 32
+            },
+            {
+              "id": "minecraft:gold_ingot",
+              "name": "金インゴット",
+              "count": 32
+            },
+            {
               "id": "minecraft:diamond",
               "name": "ダイヤモンド",
-              "count": 2
+              "count": 32
+            },
+            {
+              "id": "minecraft:lapis_lazuli",
+              "name": "ラピスラズリ",
+              "count": 32
             },
             {
               "id": "minecraft:redstone",
               "name": "レッドストーンダスト",
-              "count": 16
+              "count": 32
+            },
+            {
+              "id": "minecraft:coal",
+              "name": "石炭",
+              "count": 32
+            },
+            {
+              "id": "minecraft:copper_ingot",
+              "name": "銅インゴット",
+              "count": 32
+            },
+            {
+              "id": "minecraft:emerald",
+              "name": "エメラルド",
+              "count": 32
             }
           ],
           "reward": [
@@ -220,14 +280,44 @@
           "description": "ドリルの動きが最速になり、待ち時間が 0.6 秒になる。",
           "materials": [
             {
-              "id": "minecraft:diamond",
-              "name": "ダイヤモンド",
-              "count": 4
+              "id": "minecraft:iron_ingot",
+              "name": "鉄インゴット",
+              "count": 64
             },
             {
-              "id": "minecraft:gold_block",
-              "name": "金ブロック",
-              "count": 2
+              "id": "minecraft:gold_ingot",
+              "name": "金インゴット",
+              "count": 64
+            },
+            {
+              "id": "minecraft:diamond",
+              "name": "ダイヤモンド",
+              "count": 64
+            },
+            {
+              "id": "minecraft:lapis_lazuli",
+              "name": "ラピスラズリ",
+              "count": 64
+            },
+            {
+              "id": "minecraft:redstone",
+              "name": "レッドストーンダスト",
+              "count": 64
+            },
+            {
+              "id": "minecraft:coal",
+              "name": "石炭",
+              "count": 64
+            },
+            {
+              "id": "minecraft:copper_ingot",
+              "name": "銅インゴット",
+              "count": 64
+            },
+            {
+              "id": "minecraft:emerald",
+              "name": "エメラルド",
+              "count": 64
             }
           ],
           "reward": [
@@ -250,12 +340,12 @@
             {
               "id": "minecraft:slime_ball",
               "name": "スライムボール",
-              "count": 2
+              "count": 8
             },
             {
-              "id": "minecraft:iron_ingot",
-              "name": "鉄インゴット",
-              "count": 1
+              "id": "minecraft:firework_rocket",
+              "name": "ロケット花火",
+              "count": 16
             }
           ],
           "reward": [
@@ -277,13 +367,13 @@
           "materials": [
             {
               "id": "minecraft:firework_rocket",
-              "name": "花火ロケット",
-              "count": 3
+              "name": "ロケット花火",
+              "count": 16
             },
             {
               "id": "minecraft:blaze_powder",
               "name": "ブレイズパウダー",
-              "count": 1
+              "count": 16
             }
           ],
           "reward": [
@@ -304,11 +394,6 @@
           "description": "いろんなアイテムを金インゴットに換える、換金ブロックのレシピ本を獲得する。",
           "materials": [
             {
-              "id": "minecraft:book",
-              "name": "本",
-              "count": 1
-            },
-            {
               "id": "minecraft:chest",
               "name": "チェスト",
               "count": 1
@@ -316,7 +401,7 @@
             {
               "id": "minecraft:gold_ingot",
               "name": "金インゴット",
-              "count": 4
+              "count": 8
             }
           ],
           "reward": [
@@ -339,24 +424,24 @@
           "description": "レッドストーン信号で、前のマスの入れ物の中身や落ちているアイテムを換金して後ろへ金を出す、自動換金ブロックのレシピ本を獲得する。",
           "materials": [
             {
-              "id": "minecraft:book",
-              "name": "本",
-              "count": 1
-            },
-            {
               "id": "minecraft:hopper",
               "name": "ホッパー",
-              "count": 2
+              "count": 8
             },
             {
               "id": "minecraft:redstone",
               "name": "レッドストーンダスト",
-              "count": 8
+              "count": 16
             },
             {
               "id": "minecraft:gold_ingot",
               "name": "金インゴット",
-              "count": 8
+              "count": 16
+            },
+            {
+              "id": "kei:add_exchange",
+              "name": "換金ブロック",
+              "count": 1
             }
           ],
           "reward": [
@@ -373,30 +458,25 @@
       "category": "life",
       "name": "お代はこちらへ",
       "icon": "/game/textures/icon/billing.png",
-      "parent": "digital_wallet",
+      "parent": "redstone_paths",
       "levels": [
         {
           "description": "金額と一言メモを決めておくと、ほかの人が手持ちの金で支払ったときにレッドストーン信号を出す、請求ブロックのレシピ本を獲得する。",
           "materials": [
             {
-              "id": "minecraft:book",
-              "name": "本",
-              "count": 1
-            },
-            {
               "id": "minecraft:paper",
               "name": "紙",
-              "count": 8
+              "count": 16
             },
             {
               "id": "minecraft:redstone",
               "name": "レッドストーンダスト",
-              "count": 8
+              "count": 16
             },
             {
               "id": "minecraft:gold_ingot",
               "name": "金インゴット",
-              "count": 4
+              "count": 16
             }
           ],
           "reward": [
@@ -421,12 +501,12 @@
             {
               "id": "minecraft:slime_ball",
               "name": "スライムボール",
-              "count": 4
+              "count": 8
             },
             {
               "id": "minecraft:iron_ingot",
               "name": "鉄インゴット",
-              "count": 2
+              "count": 8
             }
           ],
           "reward": [
@@ -463,12 +543,12 @@
             {
               "id": "minecraft:slime",
               "name": "スライムブロック",
-              "count": 2
+              "count": 8
             },
             {
               "id": "minecraft:iron_ingot",
               "name": "鉄インゴット",
-              "count": 4
+              "count": 8
             }
           ],
           "reward": [
@@ -482,12 +562,12 @@
             {
               "id": "minecraft:slime",
               "name": "スライムブロック",
-              "count": 4
+              "count": 16
             },
             {
               "id": "minecraft:rabbit_foot",
               "name": "ウサギの足",
-              "count": 1
+              "count": 16
             }
           ],
           "reward": [
@@ -505,17 +585,12 @@
       "parent": "sign_paths",
       "levels": [
         {
-          "description": "じゃんけん棒の切り替えメニューに「怒り」のデザインが追加される。",
+          "description": "じゃんけん棒を使うと開く切り替えメニューに「怒り」のデザインが追加される。",
           "materials": [
             {
-              "id": "minecraft:blaze_powder",
-              "name": "ブレイズパウダー",
-              "count": 1
-            },
-            {
-              "id": "minecraft:redstone",
-              "name": "レッドストーンダスト",
-              "count": 2
+              "id": "minecraft:blaze_rod",
+              "name": "ブレイズロッド",
+              "count": 64
             }
           ],
           "reward": [
@@ -533,12 +608,22 @@
       "parent": "sign_paths",
       "levels": [
         {
-          "description": "じゃんけん棒の切り替えメニューに「最強」のデザインが追加される。",
+          "description": "じゃんけん棒を使うと開く切り替えメニューに「最強」のデザインが追加される。",
           "materials": [
             {
-              "id": "minecraft:diamond",
-              "name": "ダイヤモンド",
-              "count": 2
+              "id": "kei:item_sign_gu-",
+              "name": "じゃんけん棒[グー]",
+              "count": 1
+            },
+            {
+              "id": "kei:item_sign_tyoki",
+              "name": "じゃんけん棒[チョキ]",
+              "count": 1
+            },
+            {
+              "id": "kei:item_sign_pa-",
+              "name": "じゃんけん棒[パー]",
+              "count": 1
             }
           ],
           "reward": [
@@ -556,7 +641,7 @@
       "parent": "sign_paths",
       "levels": [
         {
-          "description": "じゃんけん棒の切り替えメニューに「ぴえん」のデザインが追加される。",
+          "description": "じゃんけん棒を使うと開く切り替えメニューに「ぴえん」のデザインが追加される。",
           "materials": [
             {
               "id": "minecraft:glass",
@@ -564,8 +649,8 @@
               "count": 1
             },
             {
-              "id": "minecraft:water_bucket",
-              "name": "水入りバケツ",
+              "id": "kei:item_pien",
+              "name": "ぴえんの被り物",
               "count": 1
             }
           ],
@@ -594,7 +679,7 @@
             {
               "id": "minecraft:slime_ball",
               "name": "スライムボール",
-              "count": 8
+              "count": 16
             }
           ],
           "reward": [
@@ -629,9 +714,9 @@
           "description": "スニーク中のぴえんボールが2倍の大きさになる。",
           "materials": [
             {
-              "id": "minecraft:slime",
-              "name": "スライムブロック",
-              "count": 4
+              "id": "minecraft:slime_ball",
+              "name": "スライムボール",
+              "count": 32
             }
           ],
           "reward": [
@@ -643,14 +728,9 @@
           "description": "スニーク中のぴえんボールが2.5倍の大きさになる。",
           "materials": [
             {
-              "id": "minecraft:slime",
-              "name": "スライムブロック",
-              "count": 8
-            },
-            {
-              "id": "minecraft:honey_block",
-              "name": "ハチミツブロック",
-              "count": 4
+              "id": "minecraft:slime_ball",
+              "name": "スライムボール",
+              "count": 64
             }
           ],
           "reward": [
@@ -668,17 +748,22 @@
       "parent": "star_end",
       "levels": [
         {
-          "description": "スパイダーマン風にロープで建物などに引っかかって移動できるようになる。\n※負荷などにより正常な操作ができない可能性があります。",
+          "description": "スパイダーマン風にロープで建物などに引っかかって移動できるようになる。\n使うボタンを押している間ロープで引っかかり、離すと外れる。エリトラを着けている間は使えない。\n※負荷などにより正常な操作ができない可能性があります。",
           "materials": [
             {
               "id": "minecraft:lead",
               "name": "リード",
-              "count": 1
+              "count": 16
             },
             {
               "id": "minecraft:tripwire_hook",
               "name": "トリップワイヤーフック",
-              "count": 1
+              "count": 16
+            },
+            {
+              "id": "minecraft:gold_block",
+              "name": "金ブロック",
+              "count": 64
             }
           ],
           "reward": [
@@ -698,7 +783,7 @@
       "parent": "app_paths",
       "levels": [
         {
-          "description": "仲間と無線で会話できるトランシーバーが手に入る。",
+          "description": "仲間と無線で会話できるトランシーバーが手に入る。\n使うボタンを押している間、同じチャンネルの人に声が届く。しゃがみながら使うとチャンネルを変えられる。",
           "materials": [
             {
               "id": "minecraft:copper_ingot",
@@ -709,6 +794,11 @@
               "id": "minecraft:redstone",
               "name": "レッドストーンダスト",
               "count": 1
+            },
+            {
+              "id": "minecraft:gold_block",
+              "name": "金ブロック",
+              "count": 32
             }
           ],
           "reward": [
@@ -731,14 +821,14 @@
           "description": "サイコロを工作できるようになるレシピ本を獲得する。",
           "materials": [
             {
-              "id": "minecraft:bone",
-              "name": "骨",
-              "count": 2
+              "id": "minecraft:bone_block",
+              "name": "骨ブロック",
+              "count": 16
             },
             {
               "id": "minecraft:emerald",
               "name": "エメラルド",
-              "count": 1
+              "count": 16
             }
           ],
           "reward": [
@@ -761,19 +851,14 @@
           "description": "サイコロ3つの役をレッドストーン信号で出すチンチロ判定機を工作できるようになるレシピ本を獲得する。",
           "materials": [
             {
-              "id": "minecraft:book",
-              "name": "本",
-              "count": 1
-            },
-            {
               "id": "minecraft:redstone",
               "name": "レッドストーンダスト",
-              "count": 8
+              "count": 16
             },
             {
               "id": "minecraft:emerald",
               "name": "エメラルド",
-              "count": 2
+              "count": 16
             }
           ],
           "reward": [
@@ -796,19 +881,14 @@
           "description": "扇風機を工作できるようになるレシピ本を獲得する。",
           "materials": [
             {
-              "id": "minecraft:book",
-              "name": "本",
-              "count": 1
-            },
-            {
               "id": "minecraft:iron_ingot",
               "name": "鉄インゴット",
-              "count": 4
+              "count": 16
             },
             {
               "id": "minecraft:redstone",
               "name": "レッドストーンダスト",
-              "count": 4
+              "count": 16
             }
           ],
           "reward": [
@@ -831,19 +911,14 @@
           "description": "モヒカンを工作できるようになるレシピ本を獲得する。",
           "materials": [
             {
-              "id": "minecraft:book",
-              "name": "本",
-              "count": 1
-            },
-            {
               "id": "minecraft:red_dye",
               "name": "赤色の染料",
-              "count": 4
+              "count": 16
             },
             {
               "id": "minecraft:emerald",
               "name": "エメラルド",
-              "count": 1
+              "count": 16
             }
           ],
           "reward": [
@@ -866,19 +941,14 @@
           "description": "レッドストーン信号が入ると設置した人にメッセージが届く、メッセージブロックを工作できるようになるレシピ本を獲得する。",
           "materials": [
             {
-              "id": "minecraft:book",
-              "name": "本",
-              "count": 1
-            },
-            {
               "id": "minecraft:paper",
               "name": "紙",
-              "count": 4
+              "count": 16
             },
             {
               "id": "minecraft:redstone",
               "name": "レッドストーンダスト",
-              "count": 4
+              "count": 16
             }
           ],
           "reward": [
@@ -895,25 +965,20 @@
       "category": "temp",
       "name": "眠らない窓口",
       "icon": "/game/textures/icon/bank_io.png",
-      "parent": "digital_wallet",
+      "parent": "redstone_paths",
       "levels": [
         {
           "description": "レッドストーン信号で口座から金を出し入れできる、出金/入金ブロックを工作できるようになるレシピ本を獲得する。",
           "materials": [
             {
-              "id": "minecraft:book",
-              "name": "本",
-              "count": 1
-            },
-            {
               "id": "minecraft:gold_ingot",
               "name": "金インゴット",
-              "count": 8
+              "count": 16
             },
             {
               "id": "minecraft:redstone",
               "name": "レッドストーンダスト",
-              "count": 8
+              "count": 16
             }
           ],
           "reward": [
@@ -938,12 +1003,12 @@
             {
               "id": "minecraft:stick",
               "name": "棒",
-              "count": 4
+              "count": 8
             },
             {
               "id": "minecraft:paper",
               "name": "紙",
-              "count": 2
+              "count": 16
             }
           ],
           "reward": [
@@ -956,8 +1021,8 @@
     {
       "id": "minecraft_root",
       "category": "life",
-      "name": "サバイバルの始まり",
-      "icon": null,
+      "name": "しゃかさばの始まり",
+      "icon": "/game/textures/items/telephone.png",
       "parent": "origin",
       "levels": [
         {
@@ -966,7 +1031,7 @@
             {
               "id": "minecraft:oak_log",
               "name": "オークの原木",
-              "count": 1
+              "count": 4
             }
           ],
           "reward": [
@@ -979,8 +1044,8 @@
     {
       "id": "life_root",
       "category": "life",
-      "name": "しゃかさばの始まり",
-      "icon": "/game/textures/items/telephone.png",
+      "name": "生活のために",
+      "icon": null,
       "parent": "minecraft_root",
       "levels": [
         {
@@ -1010,9 +1075,14 @@
           "description": "いろんな道への第一歩。",
           "materials": [
             {
-              "id": "minecraft:bread",
-              "name": "パン",
-              "count": 3
+              "id": "minecraft:gold_block",
+              "name": "金ブロック",
+              "count": 8
+            },
+            {
+              "id": "minecraft:end_stone",
+              "name": "エンドストーン",
+              "count": 8
             }
           ],
           "reward": [
@@ -1033,9 +1103,14 @@
           "description": "真下を向いてスニークを長押しした後、クリックすることでバックパックを開くことができる。",
           "materials": [
             {
-              "id": "minecraft:leather",
-              "name": "革",
-              "count": 4
+              "id": "minecraft:ender_chest",
+              "name": "エンダーチェスト",
+              "count": 1
+            },
+            {
+              "id": "minecraft:gold_ingot",
+              "name": "金インゴット",
+              "count": 32
             }
           ],
           "reward": [
@@ -1047,14 +1122,14 @@
           "description": "さらに多くのバックパックを持つことができる。",
           "materials": [
             {
-              "id": "minecraft:leather",
-              "name": "革",
-              "count": 4
+              "id": "minecraft:ender_chest",
+              "name": "エンダーチェスト",
+              "count": 2
             },
             {
-              "id": "minecraft:iron_ingot",
-              "name": "鉄インゴット",
-              "count": 2
+              "id": "minecraft:gold_ingot",
+              "name": "金インゴット",
+              "count": 64
             }
           ],
           "reward": [
@@ -1066,9 +1141,14 @@
           "description": "さらに多くのバックパックを持つことができる。",
           "materials": [
             {
-              "id": "minecraft:iron_ingot",
-              "name": "鉄インゴット",
+              "id": "minecraft:ender_chest",
+              "name": "エンダーチェスト",
               "count": 4
+            },
+            {
+              "id": "minecraft:gold_ingot",
+              "name": "金インゴット",
+              "count": 128
             }
           ],
           "reward": [
@@ -1080,9 +1160,14 @@
           "description": "さらに多くのバックパックを持つことができる。",
           "materials": [
             {
+              "id": "minecraft:ender_chest",
+              "name": "エンダーチェスト",
+              "count": 8
+            },
+            {
               "id": "minecraft:gold_ingot",
               "name": "金インゴット",
-              "count": 4
+              "count": 256
             }
           ],
           "reward": [
@@ -1094,14 +1179,14 @@
           "description": "さらに多くのバックパックを持つことができる。",
           "materials": [
             {
-              "id": "minecraft:diamond",
-              "name": "ダイヤモンド",
-              "count": 2
+              "id": "minecraft:ender_chest",
+              "name": "エンダーチェスト",
+              "count": 16
             },
             {
-              "id": "minecraft:shulker_shell",
-              "name": "シュルカーシェル",
-              "count": 2
+              "id": "minecraft:gold_ingot",
+              "name": "金インゴット",
+              "count": 512
             }
           ],
           "reward": [
@@ -1124,12 +1209,12 @@
             {
               "id": "minecraft:hopper",
               "name": "ホッパー",
-              "count": 1
+              "count": 8
             },
             {
-              "id": "minecraft:iron_ingot",
-              "name": "鉄インゴット",
-              "count": 2
+              "id": "minecraft:copper_golem_statue",
+              "name": "銅ゴーレムの像",
+              "count": 1
             }
           ],
           "reward": [
@@ -1147,7 +1232,7 @@
       "parent": "life_root",
       "levels": [
         {
-          "description": "デジタルコンパスに方向視認、距離表示機能を追加する。",
+          "description": "デジタルコンパスに方向視認、距離表示機能を追加する。\n場所を記録したデジタルコンパスを手に持つと、針が記録した場所を指し、そこまでの距離が出る。",
           "materials": [
             {
               "id": "kei:item_compass",
@@ -1157,7 +1242,12 @@
             {
               "id": "minecraft:redstone",
               "name": "レッドストーンダスト",
-              "count": 2
+              "count": 16
+            },
+            {
+              "id": "minecraft:gold_ingot",
+              "name": "金インゴット",
+              "count": 16
             }
           ],
           "reward": [
@@ -1178,9 +1268,9 @@
           "description": "プレゼントボックスと福袋の中身が豪華になる。",
           "materials": [
             {
-              "id": "minecraft:gold_ingot",
-              "name": "金インゴット",
-              "count": 8
+              "id": "minecraft:gold_block",
+              "name": "金ブロック",
+              "count": 16
             }
           ],
           "reward": [
@@ -1236,12 +1326,12 @@
             {
               "id": "minecraft:book",
               "name": "本",
-              "count": 1
+              "count": 16
             },
             {
-              "id": "minecraft:oak_planks",
-              "name": "オークの板材",
-              "count": 4
+              "id": "kei:add_crafting",
+              "name": "工作ブロック",
+              "count": 1
             }
           ],
           "reward": [
@@ -1256,7 +1346,7 @@
       "category": "life",
       "name": "仕掛けを作りたい",
       "icon": null,
-      "parent": "recipe_crafting",
+      "parent": "recipe_paths",
       "levels": [
         {
           "description": "レッドストーンで動く仕掛けを探し求めている方へ...。",
@@ -1264,6 +1354,11 @@
             {
               "id": "minecraft:redstone",
               "name": "レッドストーンダスト",
+              "count": 64
+            },
+            {
+              "id": "minecraft:gold_ingot",
+              "name": "金インゴット",
               "count": 8
             }
           ],
@@ -1277,7 +1372,7 @@
     {
       "id": "gear_paths",
       "category": "life",
-      "name": "もっと遠くへ行きたい",
+      "name": "もっと移動を便利に",
       "icon": null,
       "parent": "life_paths",
       "levels": [
@@ -1285,14 +1380,14 @@
           "description": "移動の手段や道具を探し求めている方へ...。",
           "materials": [
             {
-              "id": "minecraft:leather",
-              "name": "革",
-              "count": 2
+              "id": "minecraft:potion",
+              "name": "俊敏のポーション",
+              "count": 1
             },
             {
-              "id": "minecraft:iron_ingot",
-              "name": "鉄インゴット",
-              "count": 2
+              "id": "minecraft:potion",
+              "name": "跳躍のポーション",
+              "count": 1
             }
           ],
           "reward": [
@@ -1315,32 +1410,32 @@
             {
               "id": "minecraft:green_dye",
               "name": "緑色の染料",
-              "count": 1
+              "count": 16
             },
             {
               "id": "minecraft:red_dye",
               "name": "赤色の染料",
-              "count": 1
+              "count": 16
             },
             {
               "id": "minecraft:orange_dye",
               "name": "橙色の染料",
-              "count": 1
+              "count": 16
             },
             {
               "id": "minecraft:blue_dye",
               "name": "青色の染料",
-              "count": 1
+              "count": 16
             },
             {
               "id": "minecraft:stick",
               "name": "棒",
-              "count": 1
+              "count": 16
             },
             {
               "id": "minecraft:paper",
               "name": "紙",
-              "count": 1
+              "count": 16
             },
             {
               "id": "kei:item_kurukuru",
@@ -1400,12 +1495,12 @@
             {
               "id": "minecraft:oak_planks",
               "name": "オークの板材",
-              "count": 6
+              "count": 16
             },
             {
-              "id": "minecraft:stick",
-              "name": "棒",
-              "count": 4
+              "id": "minecraft:iron_ingot",
+              "name": "鉄インゴット",
+              "count": 16
             }
           ],
           "reward": [
@@ -1430,12 +1525,12 @@
             {
               "id": "minecraft:iron_ingot",
               "name": "鉄インゴット",
-              "count": 2
+              "count": 16
             },
             {
               "id": "minecraft:ice",
               "name": "氷",
-              "count": 1
+              "count": 16
             }
           ],
           "reward": [
@@ -1460,12 +1555,12 @@
             {
               "id": "minecraft:glass",
               "name": "ガラス",
-              "count": 2
+              "count": 16
             },
             {
               "id": "minecraft:string",
               "name": "糸",
-              "count": 1
+              "count": 16
             }
           ],
           "reward": [
@@ -1525,12 +1620,17 @@
             {
               "id": "minecraft:copper_ingot",
               "name": "銅インゴット",
-              "count": 2
+              "count": 8
             },
             {
               "id": "minecraft:redstone",
               "name": "レッドストーンダスト",
-              "count": 2
+              "count": 8
+            },
+            {
+              "id": "minecraft:gold_ingot",
+              "name": "金インゴット",
+              "count": 8
             }
           ],
           "reward": [
@@ -1553,7 +1653,12 @@
             {
               "id": "minecraft:gold_ingot",
               "name": "金インゴット",
-              "count": 1
+              "count": 8
+            },
+            {
+              "id": "minecraft:redstone",
+              "name": "レッドストーンダスト",
+              "count": 8
             }
           ],
           "reward": [
@@ -1576,7 +1681,12 @@
             {
               "id": "minecraft:redstone",
               "name": "レッドストーンダスト",
-              "count": 1
+              "count": 8
+            },
+            {
+              "id": "minecraft:iron_ingot",
+              "name": "鉄インゴット",
+              "count": 8
             }
           ],
           "reward": [
@@ -1600,6 +1710,11 @@
               "id": "minecraft:oak_planks",
               "name": "オークの板材",
               "count": 8
+            },
+            {
+              "id": "minecraft:gold_ingot",
+              "name": "金インゴット",
+              "count": 5
             }
           ],
           "reward": [
@@ -1627,7 +1742,12 @@
             {
               "id": "minecraft:iron_ingot",
               "name": "鉄インゴット",
-              "count": 1
+              "count": 16
+            },
+            {
+              "id": "minecraft:gold_ingot",
+              "name": "金インゴット",
+              "count": 8
             }
           ],
           "reward": [
@@ -1657,7 +1777,12 @@
             {
               "id": "minecraft:iron_ingot",
               "name": "鉄インゴット",
-              "count": 1
+              "count": 16
+            },
+            {
+              "id": "minecraft:gold_ingot",
+              "name": "金インゴット",
+              "count": 8
             }
           ],
           "reward": [
@@ -1682,17 +1807,17 @@
             {
               "id": "minecraft:glow_berries",
               "name": "グロウベリー",
-              "count": 1
+              "count": 16
             },
             {
               "id": "minecraft:white_wool",
               "name": "白色の羊毛",
-              "count": 1
+              "count": 16
             },
             {
               "id": "minecraft:oak_planks",
               "name": "オークの板材",
-              "count": 1
+              "count": 16
             }
           ],
           "reward": [
@@ -1717,17 +1842,17 @@
             {
               "id": "minecraft:chicken",
               "name": "生の鶏肉",
-              "count": 7
+              "count": 16
             },
             {
               "id": "minecraft:paper",
               "name": "紙",
-              "count": 1
+              "count": 16
             },
             {
               "id": "minecraft:charcoal",
               "name": "木炭",
-              "count": 1
+              "count": 16
             }
           ],
           "reward": [
@@ -1757,7 +1882,12 @@
             {
               "id": "minecraft:iron_ingot",
               "name": "鉄インゴット",
-              "count": 1
+              "count": 16
+            },
+            {
+              "id": "minecraft:gold_ingot",
+              "name": "金インゴット",
+              "count": 8
             }
           ],
           "reward": [
@@ -1787,7 +1917,12 @@
             {
               "id": "minecraft:iron_ingot",
               "name": "鉄インゴット",
-              "count": 1
+              "count": 16
+            },
+            {
+              "id": "minecraft:gold_ingot",
+              "name": "金インゴット",
+              "count": 8
             }
           ],
           "reward": [
@@ -1817,7 +1952,12 @@
             {
               "id": "minecraft:iron_ingot",
               "name": "鉄インゴット",
-              "count": 1
+              "count": 16
+            },
+            {
+              "id": "minecraft:gold_ingot",
+              "name": "金インゴット",
+              "count": 8
             }
           ],
           "reward": [
@@ -1847,7 +1987,12 @@
             {
               "id": "minecraft:iron_ingot",
               "name": "鉄インゴット",
-              "count": 1
+              "count": 16
+            },
+            {
+              "id": "minecraft:gold_ingot",
+              "name": "金インゴット",
+              "count": 8
             }
           ],
           "reward": [
@@ -1893,14 +2038,14 @@
           "description": "ロールの装備に魔法石をはめる、魔法石の台のレシピ本を獲得する。",
           "materials": [
             {
-              "id": "minecraft:book",
-              "name": "本",
-              "count": 1
-            },
-            {
               "id": "kei:dungeon_ingot",
               "name": "ダンジョンインゴット",
-              "count": 4
+              "count": 8
+            },
+            {
+              "id": "minecraft:gold_ingot",
+              "name": "金インゴット",
+              "count": 8
             }
           ],
           "reward": [
@@ -1922,11 +2067,6 @@
         {
           "description": "タンクの装備、守護の大盾のレシピ本を獲得する。",
           "materials": [
-            {
-              "id": "minecraft:book",
-              "name": "本",
-              "count": 1
-            },
             {
               "id": "kei:dungeon_ingot",
               "name": "ダンジョンインゴット",
@@ -1958,11 +2098,6 @@
           "description": "ヒーラーの装備、癒しの杖のレシピ本を獲得する。",
           "materials": [
             {
-              "id": "minecraft:book",
-              "name": "本",
-              "count": 1
-            },
-            {
               "id": "kei:dungeon_ingot",
               "name": "ダンジョンインゴット",
               "count": 6
@@ -1992,11 +2127,6 @@
         {
           "description": "アタッカーの装備、勇者の大剣のレシピ本を獲得する。",
           "materials": [
-            {
-              "id": "minecraft:book",
-              "name": "本",
-              "count": 1
-            },
             {
               "id": "kei:dungeon_ingot",
               "name": "ダンジョンインゴット",
@@ -2028,19 +2158,14 @@
           "description": "メイジの装備、黒魔の書のレシピ本を獲得する。",
           "materials": [
             {
-              "id": "minecraft:book",
-              "name": "本",
-              "count": 1
-            },
-            {
               "id": "kei:dungeon_ingot",
               "name": "ダンジョンインゴット",
               "count": 6
             },
             {
-              "id": "minecraft:ender_pearl",
-              "name": "エンダーパール",
-              "count": 4
+              "id": "minecraft:book",
+              "name": "本",
+              "count": 1
             }
           ],
           "reward": [

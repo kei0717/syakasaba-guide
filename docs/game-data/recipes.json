@@ -32,9 +32,9 @@
           "icon": "/game/textures/blocks/dice/dice_6.png",
           "materials": [
             {
-              "id": "minecraft:bone",
-              "name": "骨",
-              "count": 2
+              "id": "minecraft:bone_block",
+              "name": "骨ブロック",
+              "count": 1
             },
             {
               "id": "minecraft:redstone",
@@ -62,9 +62,9 @@
               "count": 1
             },
             {
-              "id": "minecraft:oak_planks",
-              "name": "オークの板材",
-              "count": 4
+              "id": "kei:dice",
+              "name": "サイコロ",
+              "count": 3
             }
           ]
         }
@@ -722,19 +722,24 @@
           "icon": "/game/textures/items/item_drill_pack.png",
           "materials": [
             {
+              "id": "minecraft:gold_block",
+              "name": "金ブロック",
+              "count": 32
+            },
+            {
               "id": "minecraft:iron_block",
               "name": "鉄ブロック",
-              "count": 6
+              "count": 16
             },
             {
               "id": "minecraft:diamond",
               "name": "ダイヤモンド",
-              "count": 2
+              "count": 16
             },
             {
               "id": "minecraft:piston",
               "name": "ピストン",
-              "count": 2
+              "count": 16
             }
           ]
         }
@@ -1812,14 +1817,14 @@
           "icon": "/game/textures/icon/description_1.png",
           "materials": [
             {
-              "id": "minecraft:stick",
-              "name": "棒",
-              "count": 2
+              "id": "minecraft:oak_planks",
+              "name": "オークの板材",
+              "count": 4
             },
             {
               "id": "minecraft:paper",
               "name": "紙",
-              "count": 1
+              "count": 2
             },
             {
               "id": "minecraft:ink_sac",

@@ -44,7 +44,7 @@ const sameMaterials = computed(() => {
       </table>
     </details>
     <div v-if="skill && !noSkill" class="ss-sub">
-      📘 レシピ本はスキルツリー「{{ skill.category }}」の「{{ skill.skill }}」で入手できます
+      📘 レシピ本はスキルツリーの「{{ skill.skill }}」で入手できます
     </div>
   </div>
   <div v-else class="warning custom-block"><p>レシピ「{{ tag }}」が見つかりません(ゲームから削除された可能性があります)</p></div>
